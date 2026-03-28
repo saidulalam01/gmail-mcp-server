@@ -1,0 +1,24 @@
+# OAuth credentials and tokens — NEVER commit these
+token.json
+client_secret_*.json
+
+# Python
+*.pyc
+__pycache__/
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# Environment
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store

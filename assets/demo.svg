@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="580" font-family="'SF Mono', 'Cascadia Code', 'Fira Code', Menlo, Monaco, monospace" font-size="13">
+  <style>
+    .prompt { fill: #7dd3fc }
+    .cmd { fill: #e2e8f0 }
+    .tool { fill: #a78bfa }
+    .result { fill: #86efac }
+    .dim { fill: #94a3b8 }
+    .header { fill: #f1f5f9 }
+  </style>
+
+  <!-- Window chrome -->
+  <rect width="800" height="580" rx="10" fill="#0f172a"/>
+  <rect width="800" height="36" rx="10" fill="#1e293b"/>
+  <rect y="26" width="800" height="10" fill="#1e293b"/>
+  <circle cx="20" cy="18" r="6" fill="#f87171"/>
+  <circle cx="40" cy="18" r="6" fill="#fbbf24"/>
+  <circle cx="60" cy="18" r="6" fill="#4ade80"/>
+  <text x="400" y="22" text-anchor="middle" class="dim" font-size="12">Gmail MCP Server Demo</text>
+
+  <!-- User prompt 1 -->
+  <text x="20" y="70" class="prompt">You:</text>
+  <text x="60" y="70" class="cmd">Show me my unread emails from today</text>
+
+  <!-- Response 1 -->
+  <text x="20" y="105" class="dim">  Using tool: search_emails("is:unread newer_than:1d")</text>
+  <text x="20" y="130" class="tool">Assistant:</text>
+  <text x="95" y="130" class="header">Found 3 unread emails:</text>
+
+  <text x="40" y="158" class="result">1.</text>
+  <text x="60" y="158" class="header">Meeting Tomorrow at 2pm</text>
+  <text x="40" y="176" class="dim">   From: sarah@company.com  ·  10:23 AM</text>
+
+  <text x="40" y="204" class="result">2.</text>
+  <text x="60" y="204" class="header">Invoice #4821 - March 2025</text>
+  <text x="40" y="222" class="dim">   From: billing@vendor.io  ·  9:45 AM</text>
+
+  <text x="40" y="250" class="result">3.</text>
+  <text x="60" y="250" class="header">PR Review Requested: fix-auth-flow</text>
+  <text x="40" y="268" class="dim">   From: dev-team@github.com  ·  8:12 AM</text>
+
+  <!-- User prompt 2 -->
+  <text x="20" y="308" class="prompt">You:</text>
+  <text x="60" y="308" class="cmd">Read the first one and draft a reply saying I'll be there</text>
+
+  <text x="20" y="343" class="dim">  Using tool: read_email("msg_a1b2c3")</text>
+  <text x="20" y="361" class="dim">  Using tool: draft_reply("msg_a1b2c3", "Thanks Sarah! I'll be ...")</text>
+
+  <text x="20" y="396" class="tool">Assistant:</text>
+  <text x="95" y="396" class="header">Done! Here's what I did:</text>
+  <text x="40" y="424" class="cmd">  Read the email from Sarah about tomorrow's 2pm meeting</text>
+  <text x="40" y="442" class="cmd">  in Conference Room B to discuss Q2 roadmap.</text>
+  <text x="40" y="468" class="result">  Draft reply created</text>
+  <text x="183" y="468" class="dim"> — ready to review in your Drafts folder.</text>
+
+  <!-- User prompt 3 -->
+  <text x="20" y="508" class="prompt">You:</text>
+  <text x="60" y="508" class="cmd">Send it and archive the original</text>
+
+  <text x="20" y="543" class="dim">  Using tool: send_draft("draft_x7y8z9")</text>
+  <text x="20" y="561" class="dim">  Using tool: archive_email("msg_a1b2c3")</text>
+</svg>
